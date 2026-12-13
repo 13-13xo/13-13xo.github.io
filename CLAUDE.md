@@ -13,6 +13,8 @@ Static GitHub Pages site shared by Brooke (`13-13xo`, repo owner, built the site
 - One folder per game, each a Godot 4.3 single-threaded web export (`index.html/.js/.wasm/.pck`, icons):
   - `shoot-the-shit/` — Brooke's version (Her Games, inline SVG card art)
   - `his-shoot-the-shit/` — Brennan's 1.0.0 (His Games, `card.webp` art)
+- `bez-times/` — Brennan's BEZ TIMES (His Games), a Next.js static export, not Godot. Rebuild it from `C:\Users\brenn\BEZ TIMES` in a scratch copy with `output: 'export'`, `basePath: '/bez-times'`, `trailingSlash: true` and `next build --webpack`, then copy each `__next.<seg>/.../__PAGE__.txt` to the flat dotted name beside it (`__next.<seg>.__PAGE__.txt`), which is the name the browser asks for.
+- `.nojekyll` — keeps GitHub Pages from dropping the `_next/` folder that BEZ TIMES needs.
 
 ## Adding a game
 1. Add a folder with the Godot 4.3 single-threaded web export.
